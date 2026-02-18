@@ -9,6 +9,7 @@ import AiAssistant from './pages/AiAssistant';
 import { Page } from './types';
 import { useData } from './hooks/useData';
 import { Bell, Search } from 'lucide-react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 
 const App: React.FC = () => {
   const [currentPage, setCurrentPage] = useState<Page>(Page.DASHBOARD);
@@ -86,6 +87,7 @@ const App: React.FC = () => {
            {renderPage()}
         </div>
       </main>
+      <SpeedInsights />
     </div>
   );
 };

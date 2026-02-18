@@ -5,57 +5,71 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>SI-PENDOPO | Sistem Informasi RT/RW</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
     <script>
       tailwind.config = {
         theme: {
           extend: {
             fontFamily: {
-              sans: ['Inter', 'sans-serif'],
-              serif: ['Playfair Display', 'serif'],
+              sans: ['"Plus Jakarta Sans"', 'sans-serif'], // Lebih modern daripada Inter
+              serif: ['"Playfair Display"', 'serif'],
             },
             colors: {
               pendopo: {
-                50: '#fcfaf8',
-                100: '#f6f1eb',
+                50: '#fcf9f6',
+                100: '#f5efe8',
                 200: '#ebdccf',
-                300: '#ddc1a9',
-                400: '#ca9b78',
-                500: '#bf7d52',
-                600: '#b16342',
-                700: '#934e38',
-                800: '#794133',
-                900: '#62372d',
-                950: '#351b17',
+                300: '#dec2ad',
+                400: '#ce9f83',
+                500: '#bf7d5b', // Main Brand Color
+                600: '#b26545',
+                700: '#94513a',
+                800: '#7a4334',
+                900: '#63382d',
+                950: '#351c17',
               },
-              batik: {
-                gold: '#d4af37',
-                dark: '#2c241b'
+              surface: {
+                 50: '#f8fafc',
+                 100: '#f1f5f9',
               }
+            },
+            boxShadow: {
+              'soft': '0 10px 40px -10px rgba(0,0,0,0.05)',
+              'card': '0 2px 10px rgba(0,0,0,0.03)',
+            },
+            borderRadius: {
+              '3xl': '1.5rem',
             }
           }
         }
       }
     </script>
     <style>
-      /* Custom Scrollbar for a cleaner look */
+      /* Custom Scrollbar */
       ::-webkit-scrollbar {
-        width: 8px;
-        height: 8px;
+        width: 6px;
+        height: 6px;
       }
       ::-webkit-scrollbar-track {
-        background: #f1f1f1; 
+        background: transparent; 
       }
       ::-webkit-scrollbar-thumb {
-        background: #c1c1c1; 
-        border-radius: 4px;
+        background: #e2e8f0; 
+        border-radius: 10px;
       }
       ::-webkit-scrollbar-thumb:hover {
-        background: #a8a8a8; 
+        background: #cbd5e1; 
       }
-      .bg-pattern {
-        background-color: #f6f1eb;
-        background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23bf7d52' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+      .glass-panel {
+        background: rgba(255, 255, 255, 0.7);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.5);
+      }
+      .bg-modern-pattern {
+        background-color: #f8fafc;
+        background-image: radial-gradient(#e2e8f0 1px, transparent 1px);
+        background-size: 24px 24px;
       }
     </style>
   <script type="importmap">
@@ -71,7 +85,7 @@
 }
 </script>
 </head>
-  <body class="bg-pendopo-50 text-pendopo-900 font-sans antialiased h-screen overflow-hidden">
+  <body class="bg-surface-50 text-slate-800 font-sans antialiased h-screen overflow-hidden">
     <div id="root"></div>
   </body>
 </html>
